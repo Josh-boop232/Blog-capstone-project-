@@ -1,0 +1,8 @@
+Backref in main.py : backref automatically creates the reverse relationship for you.
+
+Meaning:
+
+You define a relationship on one model
+backref magically creates the relationship on the other model, without needing to define it manually
+
+So instead of writing two relationship() definitions, backref lets you write just one.
